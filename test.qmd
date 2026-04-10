@@ -1,0 +1,20 @@
+---
+test-meta: [MAINDOCTOPSETTING]
+test-metaB: MAINDOCTOPSETTING
+format:
+  myext-html:
+    test-meta: [MAINFORMATSETTING]
+    test-metaB: MAINFORMATSETTING
+---
+
+Show the merge order:
+
+{{< meta test-meta.1 >}}
+
+{{< meta test-meta.2 >}}
+
+{{< meta test-meta.3 >}}
+
+Show how non-sequence metadata gets clobbered:
+
+{{< meta test-metaB >}}
