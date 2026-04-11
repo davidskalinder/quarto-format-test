@@ -2,5 +2,3 @@ contributes:
   formats:
     html:
       test-meta: [EXTFORMATSETTING]
-      test-metaB: EXTFORMATSETTING
-
