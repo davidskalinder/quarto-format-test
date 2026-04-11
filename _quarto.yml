@@ -1,1 +1,4 @@
+format:
+  myext-html:
+    test-meta: [_quarto.yml's format key]
 test-meta: [_quarto.yml's global YAML]
