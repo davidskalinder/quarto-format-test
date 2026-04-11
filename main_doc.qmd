@@ -3,12 +3,22 @@ test-meta: [Main .qmd doc's global YAML]
 format:
   myext-html:
     test-meta: [Main doc's format key]
+metadata-files: 
+  - _mymeta.yml
 ---
 
-Show the merge order:
+---------- Show the merge order: ----------
 
 {{< meta test-meta.1 >}}
 
 {{< meta test-meta.2 >}}
 
 {{< meta test-meta.3 >}}
+
+{{< meta test-meta.4 >}}
+
+{{< meta test-meta.5 >}}
+
+{{< meta test-meta.6 >}}
+
+{{< meta project.test-meta >}}
