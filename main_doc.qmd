@@ -1,8 +1,8 @@
 ---
-test-meta: [MAINDOCTOPSETTING]
+test-meta: [Main .qmd doc's global YAML]
 format:
   myext-html:
-    test-meta: [MAINFORMATSETTING]
+    test-meta: [Main doc's format key]
 ---
 
 Show the merge order:

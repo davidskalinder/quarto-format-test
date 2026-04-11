@@ -1,4 +1,4 @@
 contributes:
   formats:
     html:
-      test-meta: [EXTFORMATSETTING]
+      test-meta: [Extension's format key]
