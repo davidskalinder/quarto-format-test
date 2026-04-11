@@ -1,0 +1,4 @@
+format:
+  myext-html:
+    test-meta: [Included metadata file's format key]
+test-meta: [Included metadata file's global YAML]
