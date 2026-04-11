@@ -1,10 +1,10 @@
 ---
+metadata-files: 
+  - _mymeta.yml
 test-meta: [Main .qmd doc's global YAML]
 format:
   myext-html:
     test-meta: [Main doc's format key]
-metadata-files: 
-  - _mymeta.yml
 ---
 
 ---------- Show the merge order: ----------
