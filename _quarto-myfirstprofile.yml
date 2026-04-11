@@ -1,0 +1,4 @@
+format:
+  myext-html:
+    test-meta: [First non-default profile in group's format key]
+test-meta: [First non-default profile in group's global YAML]

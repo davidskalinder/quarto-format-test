@@ -1,0 +1,4 @@
+format:
+  myext-html:
+    test-meta: [Default profile's format key]
+test-meta: [Default profile's global YAML]
