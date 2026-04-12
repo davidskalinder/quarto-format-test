@@ -21,4 +21,26 @@ format:
 
 {{< meta test-meta.6 >}}
 
-{{< meta project.test-meta >}}
+{{< meta test-meta.7 >}}
+
+{{< meta test-meta.8 >}}
+
+{{< meta test-meta.9 >}}
+
+{{< meta test-meta.10 >}}
+
+{{< meta test-meta.11 >}}
+
+{{< meta test-meta.12 >}}
+
+{{< meta test-meta.13 >}}
+
+{{< meta test-meta.14 >}}
+
+{{< meta test-meta.15 >}}
+
+{{< meta test-meta.16 >}}
+
+{{< meta test-meta.17 >}}
+
+{{< meta test-meta.18 >}}
