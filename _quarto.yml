@@ -5,5 +5,5 @@ test-meta: [_quarto.yml's top-level YAML]
 profile:
   default: mydefaultprofile
   group:
-    - [myfirstprofile]
-    - [mysecondprofile]
+    - [myfirstgroupprofile]
+    - [mysecondgroupprofile]
