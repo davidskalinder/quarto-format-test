@@ -1,0 +1,4 @@
+format:
+  myext-html:
+    test-meta: [format key of profile named second in quarto render --profile]
+test-meta: [Top-level YAML of profile named second in quarto render --profile]
