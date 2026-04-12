@@ -1,7 +1,7 @@
 ---
 metadata-files: 
   - _mymeta.yml
-test-meta: [Subdirectory .qmd doc's global YAML]
+test-meta: [Subdirectory .qmd doc's top-level YAML]
 format:
   myext-html:
     test-meta: [Subdirectory doc's format key]

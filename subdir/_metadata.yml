@@ -1,4 +1,4 @@
 format:
   myext-html:
     test-meta: [Subdirectory _metadata.yml's format key]
-test-meta: [Subdirectory _metadata.yml's global YAML]
+test-meta: [Subdirectory _metadata.yml's top-level YAML]

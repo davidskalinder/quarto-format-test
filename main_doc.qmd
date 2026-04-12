@@ -1,7 +1,7 @@
 ---
 metadata-files: 
   - _mymeta.yml
-test-meta: [Main .qmd doc's global YAML]
+test-meta: [Main .qmd doc's top-level YAML]
 format:
   myext-html:
     test-meta: [Main doc's format key]

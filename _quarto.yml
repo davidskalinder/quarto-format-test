@@ -1,7 +1,7 @@
 format:
   myext-html:
     test-meta: [_quarto.yml's format key]
-test-meta: [_quarto.yml's global YAML]
+test-meta: [_quarto.yml's top-level YAML]
 profile:
   default: mydefaultprofile
   group:
