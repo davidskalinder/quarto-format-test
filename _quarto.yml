@@ -6,3 +6,4 @@ profile:
   default: mydefaultprofile
   group:
     - [myfirstprofile]
+    - [mysecondprofile]
