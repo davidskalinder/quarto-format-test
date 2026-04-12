@@ -1,4 +1,4 @@
 format:
   myext-html:
-    test-meta: [Second non-default profile in group's format key]
-test-meta: [Second non-default profile in group's global YAML]
+    test-meta: [Second group-default global-non-default profile's format key]
+test-meta: [Second group-default global-non-default profile's top-level YAML]
