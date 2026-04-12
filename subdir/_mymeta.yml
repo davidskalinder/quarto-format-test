@@ -1,0 +1,4 @@
+format:
+  myext-html:
+    test-meta: [Subdirectory's included metadata file's format key]
+test-meta: [Subdirectory's included metadata file's global YAML]

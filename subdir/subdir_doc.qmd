@@ -1,0 +1,46 @@
+---
+metadata-files: 
+  - _mymeta.yml
+test-meta: [Subdirectory .qmd doc's global YAML]
+format:
+  myext-html:
+    test-meta: [Subdirectory doc's format key]
+---
+
+---------- Show the merge order: ----------
+
+{{< meta test-meta.1 >}}
+
+{{< meta test-meta.2 >}}
+
+{{< meta test-meta.3 >}}
+
+{{< meta test-meta.4 >}}
+
+{{< meta test-meta.5 >}}
+
+{{< meta test-meta.6 >}}
+
+{{< meta test-meta.7 >}}
+
+{{< meta test-meta.8 >}}
+
+{{< meta test-meta.9 >}}
+
+{{< meta test-meta.10 >}}
+
+{{< meta test-meta.11 >}}
+
+{{< meta test-meta.12 >}}
+
+{{< meta test-meta.13 >}}
+
+{{< meta test-meta.14 >}}
+
+{{< meta test-meta.15 >}}
+
+{{< meta test-meta.16 >}}
+
+{{< meta test-meta.17 >}}
+
+{{< meta test-meta.18 >}}
